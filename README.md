@@ -54,6 +54,8 @@ It can be used for activities such as:
 
 <img width="1920" height="1080" alt="Lab architecture diagram" src="https://github.com/user-attachments/assets/84b5ca42-3539-4df9-8bf6-9fe5edd35d8b" />
 <img width="1920" height="1080" alt="Lab architecture diagram continued" src="https://github.com/user-attachments/assets/5392626e-5ade-4753-bb1e-eed72960415f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/61928436-9817-4cad-b83f-dfff147cdc80" />
+
 
 Additional target machines can be added to the same virtual network in future projects.
 
