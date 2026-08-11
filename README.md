@@ -227,3 +227,13 @@ I learned that documenting commands, configuration, screenshots, problems, and s
 ## 🔐 Security & Ethical Use
 
 This laboratory is intended strictly for education purposes only.
+
+
+
+📌 Project Information
+
+Program Name: Cybersecurity at Networkwalks | Week: 01 | Project: Cybersecurity & Pentesting Lab Setup | Repository: GitHub
+
+
+
+
