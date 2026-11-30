@@ -1,10 +1,16 @@
 # 🔐 Cybersecurity Lab Environment Setup
 ### Building an isolated virtual lab for penetration testing and ethical hacking practice
 
-`Skill` `Cybersecurity` `Ver` `Virtualbox v7.2` `Kali Linux` `v2026.2` `Skill` `Linux` `Network` `10.0.0.0/24` `Penetration Testing`
-`Skill` `Virtualization` `GitHub` `Kali Linux` `NetworkWalks` `Kali Linux` `Ethical Hacking` `Isah Aruna`
+**Stack:** VirtualBox 7.0 | Kali Linux 2026.2 | NAT Network 10.0.0.0/24 | Ubuntu host
 
 ---
+
+## Summary
+- **Built:** Isolated Kali Linux lab on a private VirtualBox NAT Network
+- **Verified:** IP, gateway, internet, DNS and Nmap checks
+- **Safeguard:** Clean VM snapshot for recovery
+- **Next:** Target VMs added for scanning and pentest projects
+
 
 ## 📌 Project Overview
 
